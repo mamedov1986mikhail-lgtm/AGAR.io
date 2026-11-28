@@ -30,10 +30,10 @@ namespace agar
 {
 
 constexpr int kMaxPlayers = 16;            
-constexpr float kWorldW = 4000.f;          
-constexpr float kWorldH = 4000.f;
+constexpr float kWorldW = 2000.f;          
+constexpr float kWorldH = 2000.f;
 constexpr float kStartDiameter = 30.f;     
-constexpr int kFoodCount = 1200;          
+constexpr int kFoodCount = 600;          
 constexpr int kTickHz = 30;               
 constexpr int kSkinCount = 11;             
 constexpr int kColorSkins = 8;

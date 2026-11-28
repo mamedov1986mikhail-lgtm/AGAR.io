@@ -35,6 +35,6 @@ inline sf::Color darker(sf::Color c, float k = 0.6f)
 }
 
 constexpr unsigned kWinW = 1280;
-constexpr unsigned kWinH = 720;
+constexpr unsigned kWinH = 740;
 
 }  

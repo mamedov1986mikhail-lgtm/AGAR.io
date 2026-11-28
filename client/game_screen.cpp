@@ -31,7 +31,7 @@ sf::Color foodColor(int type)
 {
     switch (type) 
     {
-        case 0: return sf::Color(190, 235, 90);
+        case 0: return sf::Color(0, 100, 255);
         case 1: return sf::Color(255, 170, 60);
         default: return sf::Color(255, 90, 190);
     }
